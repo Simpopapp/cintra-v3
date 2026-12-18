@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { acts, chapters, finalQuestions } from "@/lib/script-content";
+import { acts, chapters, finalQuestions, originalChapters } from "@/lib/script-content";
 import {
   PAUSE_DURATION,
   pauseIsComplete,
@@ -11,6 +11,7 @@ import {
 describe("Metaconsciência rules", () => {
   it("covers exactly thirty topics once across five acts", () => {
     expect(chapters.map((c) => c.id)).toEqual(Array.from({ length: 30 }, (_, i) => i + 1));
+    expect(originalChapters.map((c) => c.id)).toEqual(chapters.map((c) => c.id));
     expect(acts.map((a) => chapters.filter((c) => c.act === a.id).length)).toEqual([
       5, 7, 14, 3, 1,
     ]);

@@ -13,7 +13,7 @@ export function lucidityText() {
   return `${signature}\n\nCARTÃO DE LUCIDEZ\n\n${finalQuestions.map((q, i) => `${i + 1}. ${q}`).join("\n")}\n\nRemover os véus não significa descobrir todas as respostas. Significa adquirir coragem para continuar perguntando.`;
 }
 export function synthesisText() {
-  return `${signature}\n\nSÍNTESE EDITORIAL\nAdaptação do planejamento da experiência; não é transcrição do roteiro original.\n\n${chapters.map((c) => `${String(c.id).padStart(2, "0")}. ${c.title}\n${c.quote}\n${c.body}${c.lens ? `\nLente: ${c.lens}` : ""}`).join("\n\n")}\n\n${lucidityText()}`;
+  return `${signature}\n\nSÍNTESE EDITORIAL\nAdaptação editorial conferida com o roteiro original de CINTRA; não é transcrição do roteiro original.\n\n${chapters.map((c) => `${String(c.id).padStart(2, "0")}. ${c.title}\n${c.quote}\n${c.body}${c.lens ? `\nLente: ${c.lens}` : ""}`).join("\n\n")}\n\n${lucidityText()}`;
 }
 export function downloadBlob(blob: Blob, filename: string) {
   const url = URL.createObjectURL(blob);

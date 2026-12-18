@@ -231,13 +231,15 @@ function Contact() {
         <Dialog.Content className="lens-dialog">
           <Dialog.Title>Uma conversa fora do palco.</Dialog.Title>
           <Dialog.Description>
-            Metaconsciência é apresentada por Thiago Macedo Brasil e CINTRA. O canal oficial para
-            convites ainda não foi informado neste projeto.
+            Metaconsciência é apresentada por Thiago Macedo Brasil e CINTRA. Para conversar sobre
+            a palestra e convites, acesse o perfil oficial no TikTok.
           </Dialog.Description>
           <p className="small-note">
-            Não coletamos mensagens aqui. Um contato oficial será exibido quando for fornecido pelos
-            responsáveis.
+            Não coletamos mensagens aqui. A conversa continua fora desta experiência, no TikTok.
           </p>
+          <a className="outline-button" href="https://www.tiktok.com/@conscientesaction4" target="_blank" rel="noopener noreferrer">
+            TikTok · @conscientesaction4 <ArrowUpRight size={16} />
+          </a>
           <Dialog.Close className="dialog-close" aria-label="Fechar contato">
             <X size={20} />
           </Dialog.Close>

@@ -155,9 +155,9 @@ export const chapters: Chapter[] = [
   {
     id: 17,
     act: 3,
-    title: "A pausa",
-    quote: "Não reagir também pode ser uma escolha.",
-    body: "Uma pausa não precisa negar a emoção. Ela pode permitir reconhecer o que se sente, a interpretação em curso e a ação possível. Em situações de perigo real, proteger-se continua sendo prioridade.",
+    title: "Pensamento, emoção, impulso e decisão",
+    quote: "Pensamento ≠ verdade. Emoção ≠ ordem.",
+    body: "Desejo não é decisão. Impulso não é destino. Você pode sentir sem obedecer automaticamente, pensar sem acreditar automaticamente e desejar sem precisar realizar o desejo.",
     lens: "",
     lensLabel: "",
   },
@@ -328,3 +328,160 @@ export const finalQuestions = [
 ];
 export const signature =
   "METACONSCIÊNCIA — A Engenharia do Teatro Social\nRoteiro de CINTRA · Apresentado por Thiago Macedo Brasil e CINTRA";
+
+// Fixed original script supplied by the owner; only PDF line wrapping is normalized.
+export const originalChapters: { id: number; title: string; text: string }[] = [
+  {
+    "id": 1,
+    "title": "HIPNOSE — O PRIMEIRO VÉU",
+    "text": "Contextualização: Uma distinção importante aqui é que a hipnose possui uma tradição própria de pesquisa. Estudos contemporâneos investigam como sugestões hipnóticas podem influenciar experiências subjetivas, percepção, cognição e comportamento, mas existem diferentes modelos para explicar esses efeitos. Então, quando aproximamos hipnose e manipulação nesta palestra, estamos usando os pontos de contato entre os temas — atenção, expectativa, sugestão e interpretação — e não dizendo que hipnose seja sinônimo de controle da mente. Nossa investigação começou pela relação entre hipnose e manipulação. Existe aproximação entre os temas porque ambos podem envolver atenção, expectativa, sugestão, interpretação, linguagem, percepção e comportamento. Mas eles não são a mesma coisa. Hipnose não deve ser entendida simplesmente como “controle da mente”. A pesquisa contemporânea investiga como sugestões hipnóticas podem modificar experiências subjetivas, percepção, cognição, comportamento e sensação de agência, existindo diferentes teorias sobre os mecanismos envolvidos. Primeiro aprendizado: “Influenciar a experiência de alguém não significa possuir controle absoluto sobre essa pessoa.”"
+  },
+  {
+    "id": 2,
+    "title": "PERSUASÃO, MANIPULAÇÃO E PROPAGANDA",
+    "text": "Persuasão: tentativa de influenciar por meio de comunicação, argumentos, razões, apelos ou apresentação de informações. Manipulação: pode envolver influência que oculta intenções, distorce elementos relevantes, explora vulnerabilidades ou reduz a capacidade de avaliação autônoma. Propaganda: comunicação planejada para influenciar atitudes e comportamentos de grupos. O ponto de contato é a construção de significado. Não reagimos apenas ao acontecimento; reagimos também àquilo que acreditamos que ele significa."
+  },
+  {
+    "id": 3,
+    "title": "A ATENÇÃO — A PRIMEIRA PORTA",
+    "text": "Uma sequência útil para a análise é: Atenção → interpretação → emoção → significado → decisão → comportamento. Uma pergunta, imagem, narrativa, manchete ou símbolo pode direcionar atenção. Isso não significa que toda atenção seja controlada externamente; significa que atenção é um recurso limitado e disputado. Pergunta-chave: “Quem está escolhendo aquilo para o qual eu estou olhando?”"
+  },
+  {
+    "id": 4,
+    "title": "A LINGUAGEM COMO ORGANIZADORA DA EXPERIÊNCIA",
+    "text": "A linguagem não apenas descreve o mundo; também ajuda a organizá-lo. “Ele cometeu um erro” e “ele é um fracasso” podem partir de um mesmo acontecimento, mas produzem enquadramentos diferentes. Palavras como certo, errado, sucesso, fracasso, herói, vilão, vítima e vencedor carregam enquadramentos que podem influenciar o que percebemos como relevante."
+  },
+  {
+    "id": 5,
+    "title": "METACONSCIÊNCIA — A CONSCIÊNCIA DA PRÓPRIA EXPERIÊNCIA",
+    "text": "Metaconsciência pode ser utilizada como conceito amplo para descrever a capacidade de perceber os próprios processos mentais e experienciais. “Estou com raiva” → “Percebo que estou com raiva” → “Percebo que estou percebendo minha raiva e observando a história que minha mente está construindo para justificá-la.” Pensamento não precisa virar crença. Emoção não precisa virar ação. Impulso não precisa virar decisão."
+  },
+  {
+    "id": 6,
+    "title": "O TEATRO SOCIAL",
+    "text": "Contextualização: E aqui a metáfora encontra uma referência particularmente interessante. O sociólogo Erving Goffman, em A Representação do Eu na Vida Cotidiana, também utilizou a linguagem do teatro para analisar as interações sociais. Pessoas desempenham papéis, apresentam determinadas versões de si mesmas e lidam com uma plateia. O nosso conceito de “teatro social” parte dessa ideia, mas a amplia para pensar também cultura, linguagem, instituições, tecnologia e os processos internos do indivíduo. A sociedade pode ser observada como um grande teatro: palco, personagens, figurinos, roteiros, plateia e diferentes agentes capazes de influenciar o roteiro. Não existe necessariamente um único diretor. O teatro social é construído pela interação entre cultura, família, linguagem, instituições, economia, religião, educação, tecnologia, relações, interesses, incentivos e indivíduos. O roteiro é frequentemente coautorado."
+  },
+  {
+    "id": 7,
+    "title": "A CHAVE DE SALOMÃO COMO METÁFORA",
+    "text": "A Clavicula Salomonis pertence à tradição dos grimórios atribuídos a Salomão. Aqui, “chave” é utilizada como metáfora: aquilo que permite abrir uma estrutura anteriormente fechada. Conhecimento pode ser uma chave. Uma pergunta pode ser uma chave. Uma percepção pode ser uma chave. Metaconsciência pode funcionar como uma chave para observar o próprio mecanismo de identificação."
+  },
+  {
+    "id": 8,
+    "title": "A SEGUNDA LEI HERMÉTICA — CORRESPONDÊNCIA",
+    "text": "Formulação tradicional: “O que está em cima é como o que está embaixo; o que está embaixo é como o que está em cima.” Trata-se de uma formulação hermética/esotérica, não de uma lei científica demonstrada. Como metáfora, podemos observar correspondências entre indivíduo e sociedade. Indivíduo: pensamento → emoção → comportamento. Sociedade: narrativa → emoção coletiva → comportamento coletivo. O indivíduo reproduz padrões sociais e a sociedade é continuamente reconstruída pelos indivíduos."
+  },
+  {
+    "id": 9,
+    "title": "QUEM ESCREVE O ROTEIRO?",
+    "text": "Não é uma única pessoa. O personagem é formado por camadas: vínculo, linguagem, família, escola, amigos, religião, cultura, mídia, instituições, internet e mercado. A criança aprende relações antes de formular teorias sobre relações. Aprende também categorias: certo, errado, permitido, proibido, sucesso, fracasso, pertencimento e identidade."
+  },
+  {
+    "id": 10,
+    "title": "ARQUÉTIPO, MITO, SÍMBOLO E RITUAL",
+    "text": "Contextualização: Nesse ponto, estamos entrando deliberadamente em outra lente: a psicologia analítica de Carl Gustav Jung. É daí que vêm conceitos como arquétipo, persona e sombra. Jung oferece aqui uma estrutura interpretativa para pensar símbolos, narrativas e papéis na construção da identidade. Não estamos apresentando esses conceitos como entidades científicas literalmente comprovadas, mas como uma lente específica para interpretar a experiência humana. Uma cadeia útil para compreender a construção cultural de significado: Arquétipo → Mito → Símbolo → Ritual → Norma → Persona → Identidade. Na perspectiva junguiana, arquétipos são padrões simbólicos recorrentes. Aqui Jung é utilizado como lente interpretativa, não como prova de entidades científicas literalmente comprovadas. Arquétipo oferece modelo de personagem; mito transforma o modelo em narrativa; símbolo condensa a narrativa; ritual transforma significado em experiência repetida; norma transforma repetição em expectativa social; persona transforma expectativa em papel; identidade transforma o papel em “Eu sou isso”."
+  },
+  {
+    "id": 11,
+    "title": "A PERSONA",
+    "text": "Persona não significa simplesmente falsidade. É a interface social através da qual nos relacionamos. Podemos desempenhar papéis de pai, mãe, filho, amigo, profissional, líder, aluno, companheiro ou cidadão. O problema começa quando o papel deixa de ser algo que desempenhamos e passa a definir completamente aquilo que acreditamos ser."
+  },
+  {
+    "id": 12,
+    "title": "DESEJO E MEDO — O MOTOR DO PERSONAGEM",
+    "text": "Um personagem não funciona apenas porque possui um papel. Ele deseja alguma coisa e teme alguma coisa. Desejos: pertencimento, reconhecimento, amor, segurança, liberdade, status, poder e sentido. Medos: rejeição, abandono, fracasso, perda, vergonha e exclusão. Necessidade → desejo → expectativa → emoção → decisão → comportamento → consequência."
+  },
+  {
+    "id": 13,
+    "title": "O CICLO DA RECOMPENSA",
+    "text": "Contextualização: Quando falamos em repetição de comportamentos a partir das suas consequências, existe uma referência importante na psicologia behaviorista. B. F. Skinner desenvolveu estudos sobre condicionamento operante e reforço, mostrando como consequências podem aumentar ou diminuir a probabilidade de determinados comportamentos voltarem a ocorrer. O nosso ciclo não pretende resumir toda a teoria de Skinner; estamos utilizando essa contribuição como uma lente para pensar como repetição e consequência podem participar da formação de hábitos. Um comportamento pode ser reforçado por reconhecimento, alívio ou outras consequências. O ciclo pode ser: comportamento → recompensa → repetição → hábito → identidade. A pessoa pode passar de “eu faço isso” para “eu sou isso”."
+  },
+  {
+    "id": 14,
+    "title": "JOGOS PSICOLÓGICOS",
+    "text": "Podemos observar padrões relacionais como Salvador ↔ Vítima, Acusador ↔ Defensor e Dominador ↔ Submisso. Esses termos não são diagnósticos automáticos; servem para observar padrões. O problema aparece quando as pessoas deixam de perceber que estão entrando repetidamente na mesma dinâmica e o jogo passa a parecer uma identidade fixa."
+  },
+  {
+    "id": 15,
+    "title": "CONDICIONAMENTO",
+    "text": "Não começamos a vida escolhendo idioma, família, época, cultura, ambiente ou primeiras referências. Entramos em um teatro que já estava funcionando. Experiência → repetição → associação → expectativa → resposta."
+  },
+  {
+    "id": 16,
+    "title": "O INTERVALO ENTRE ESTÍMULO E RESPOSTA",
+    "text": "Contextualização: Essa ideia é frequentemente associada a Viktor Frankl, mas a autoria da conhecida formulação sobre o “espaço entre estímulo e resposta” não é suficientemente estabelecida para tratá-la aqui como uma citação literal de Frankl. Por isso, usamos apenas a ideia como uma formulação compatível com o tema da palestra: perceber o estímulo, perceber a própria reação e criar a possibilidade de escolher como responder. A metaconsciência introduz uma pausa: “Estou sentindo raiva.” “Estou interpretando isso como ameaça.” “Meu impulso é reagir.” “Preciso reagir?” Liberdade não precisa significar ausência absoluta de condicionamento. Pode significar capacidade crescente de reconhecer condicionamentos e responder deliberadamente a eles."
+  },
+  {
+    "id": 17,
+    "title": "PENSAMENTO, EMOÇÃO, IMPULSO E DECISÃO",
+    "text": "Pensamento ≠ verdade. Emoção ≠ ordem. Desejo ≠ decisão. Impulso ≠ destino. Você pode sentir algo sem obedecer automaticamente; pensar algo sem acreditar automaticamente; desejar algo sem precisar realizá-lo."
+  },
+  {
+    "id": 18,
+    "title": "A IDENTIDADE",
+    "text": "Experiência → memória → interpretação → narrativa → identidade. Perguntas: “Quando comecei a acreditar nisso?” “Quem me ensinou isso?” “Essa crença ainda me serve?” “Quem eu seria sem essa narrativa?”"
+  },
+  {
+    "id": 19,
+    "title": "A SOMBRA",
+    "text": "Contextualização: Voltando à linguagem de Jung, a sombra não significa simplesmente “o lado mau” de uma pessoa. Na psicologia analítica, o conceito se refere a aspectos da personalidade que não foram reconhecidos ou integrados à consciência. Por isso, olhar para a sombra pode significar investigar também agressividade, ambição, vulnerabilidade, criatividade ou desejos que aprendemos a rejeitar. Na linguagem junguiana, a Sombra representa aspectos que foram rejeitados, negados ou não integrados à consciência. Não significa simplesmente maldade. Pode conter agressividade, ambição, sexualidade, vulnerabilidade, criatividade, coragem, desejo e espontaneidade. Pergunta: “O que existe em mim que ainda não consigo olhar sem julgamento?”"
+  },
+  {
+    "id": 20,
+    "title": "PROJEÇÃO",
+    "text": "Contextualização: A projeção também precisa ser tratada com cuidado. Dentro da tradição psicológica que utiliza esse conceito, ela pode ajudar a pensar como aspectos que não reconhecemos em nós influenciam a percepção que temos dos outros. Mas isso não transforma toda crítica em projeção. Uma pessoa pode estar reagindo a algo real. A pergunta metaconsciente é justamente investigar de onde vem a nossa reação, sem transformar uma hipótese em resposta automática. Às vezes aquilo que não reconhecemos em nós pode influenciar a maneira como percebemos os outros. Mas nem toda crítica é projeção e nem todo incômodo revela algo reprimido. A metaconsciência pergunta: “Por que isso me afeta dessa maneira?”"
+  },
+  {
+    "id": 21,
+    "title": "A MORTE DO EGO",
+    "text": "“Morte do ego” pode ser interpretada contemplativamente como redução da identificação absoluta com a própria narrativa de identidade. Não significa destruir literalmente a personalidade. Antes: “Eu sou isso.” Depois: “Isso faz parte da experiência que chamo de eu.”"
+  },
+  {
+    "id": 22,
+    "title": "O OBSERVADOR",
+    "text": "Percebo um pensamento. Percebo uma emoção. Percebo uma persona. Surge a sensação de existir um observador. Essa experiência pode ser encontrada em tradições contemplativas. Porém, sentir-se como testemunha da própria experiência não constitui, por si só, prova científica de uma consciência metafísica independente do cérebro."
+  },
+  {
+    "id": 23,
+    "title": "A CAIXA DE PANDORA",
+    "text": "Abrir a caixa simboliza olhar para dentro sem saber exatamente o que será encontrado: medo, vaidade, desejo, contradição, necessidade de aprovação, ressentimento, insegurança, ambição, vulnerabilidade e autoengano. A proposta não é condenar o que aparece, mas observar. “Sou capaz de observar inclusive aquilo em mim que preferia não observar.”"
+  },
+  {
+    "id": 24,
+    "title": "A ARMADILHA DO EGO ESPIRITUAL",
+    "text": "A pessoa pode abandonar “sou superior porque tenho dinheiro” e substituí-lo por “sou superior porque despertei”. A forma da identidade muda; a identificação permanece. Pode nascer uma nova persona: “O Desperto”. Uma defesa importante contra essa armadilha é preservar a possibilidade de dizer: “Talvez eu esteja enganado.”"
+  },
+  {
+    "id": 25,
+    "title": "A ALQUIMIA INTERIOR",
+    "text": "Como metáfora, a alquimia pode representar transformação interior. Nigredo: dissolução e confronto. Albedo: clarificação e separação. Rubedo: integração e transformação. A finalidade não seria simplesmente destruir o ego, mas transformar a relação com ele: utilizar o personagem sem confundi-lo com a totalidade do ser."
+  },
+  {
+    "id": 26,
+    "title": "A FÊNIX",
+    "text": "A Fênix representa transformação. Algo morre: uma crença, identificação, narrativa, necessidade ou forma antiga de existir. Algo novo surge. A Fênix não retorna exatamente como antes. Ela retorna transformada."
+  },
+  {
+    "id": 27,
+    "title": "A VERDADEIRA CHAVE",
+    "text": "Talvez a chave não seja descobrir definitivamente quem sou, mas perceber como estou construindo aquilo que chamo de eu. Perguntas: Como penso? Como desejo? Como temo? Como interpreto? Como reajo? Que papel estou desempenhando? O que estou tentando proteger? O que estou tentando provar? Estou escolhendo ou apenas repetindo?"
+  },
+  {
+    "id": 28,
+    "title": "A GRANDE INVERSÃO",
+    "text": "No começo: “Quem está manipulando o teatro?” Agora: “Que partes do teatro eu mesmo continuo alimentando?” Isso não significa culpar o indivíduo; significa devolver-lhe agência. Somos simultaneamente atores, espectadores, coautores e portadores da chave."
+  },
+  {
+    "id": 29,
+    "title": "A GRANDE SÍNTESE",
+    "text": "EXTERNO: Sociedade → Cultura → Linguagem → Narrativa → Norma → Papel social. INTERNO: Experiência → Interpretação → Crença → Identidade → Desejo/medo → Comportamento. CICLO: Comportamento → Repetição → Hábito → Relação → Grupo → Cultura → Sociedade."
+  },
+  {
+    "id": 30,
+    "title": "A PERGUNTA FINAL",
+    "text": "Em vez de perguntar apenas “Quem sou eu?”, podemos começar por: “O que está acontecendo em mim?”, “Como estou interpretando isso?”, “Qual parte de mim está falando?”, “Que medo ou desejo está participando?”, “Qual papel estou desempenhando?”, “Essa reação é escolha ou automatismo?”, “Essa crença foi escolhida ou herdada?”, “Preciso continuar representando esse papel?”"
+  }
+];
+export const originalOpening = "Imagine entrar em um teatro. As luzes estão acesas. Existe um palco. Existem personagens. Existem figurinos. Existem regras. Existe uma plateia. E existe um roteiro. Agora imagine que, depois de assistir à peça durante anos, você descobre uma coisa: “Você também está no palco.” A pergunta central não é apenas “Quem está manipulando quem?”, mas “Que partes do roteiro eu aprendi a representar sem sequer perceber que estava representando?” A proposta não é ensinar manipulação nem criar paranoia. É desenvolver a capacidade de observar mecanismos que participam da construção da percepção, identidade e comportamento.";
+export const originalClosing = "Talvez a verdadeira liberdade não seja sair do teatro. Talvez seja acordar dentro dele. Não precisamos destruir todas as instituições, rejeitar todos os papéis, desconfiar de todas as pessoas ou transformar o mundo em uma conspiração. Precisamos aprender a enxergar o mecanismo enquanto participamos dele. O palco está fora. Mas também está dentro. O roteiro está na sociedade. Mas também está na mente. A máscara está no rosto. Mas também pode estar na identidade. E a chave talvez sempre tenha estado na capacidade de observar.";
+export const originalFinale = "“O maior véu não é aquilo que escondem de nós. É aquilo que repetimos tantas vezes que deixamos de perceber que aprendemos.” Ver o pensamento sem ser obrigado a obedecê-lo; sentir a emoção sem ser obrigado a agir por ela; reconhecer a persona sem confundi-la com o ser; perceber o roteiro sem esquecer que também participamos da escrita. VER O INVISÍVEL. QUESTIONAR O AUTOMÁTICO. RECONHECER OS MECANISMOS. INTEGRAR AQUILO QUE FOI REJEITADO. E ENTÃO ESCOLHER. Teatro Social — Ministrante: CINTRA “O palco está dentro do ator. E o palco também é reconstruído pelos atores.” Remover os véus não significa descobrir todas as respostas. Significa adquirir coragem para continuar perguntando.";
